@@ -1,0 +1,129 @@
+{
+  "identifier" : "BDF0BAC9",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "1642754029",
+    "_developerTeamID" : "ZR8Q9SMAF9",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 764013266.91259694,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21022427",
+      "localizations" : [
+
+      ],
+      "name" : "The Referral Pro Subscriptions",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "99.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "1647158757",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Flexible monthly plan, cancel anytime.",
+              "displayName" : "Monthly Plan",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.referralpro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Referral Pro Monthly Package",
+          "subscriptionGroupID" : "21022427",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "999.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "1647159229",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Flexible yearly plan, cancel anytime.",
+              "displayName" : "Yearly Plan",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.referralpro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Referral Pro Yearly Package",
+          "subscriptionGroupID" : "21022427",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,151 @@
+# Automatically resolve the react_native_pods.rb path with Node.js
+require Pod::Executable.execute_command('node', ['-p',
+  'require.resolve(
+    "react-native/scripts/react_native_pods.rb",
+    {paths: [process.argv[1]]},
+  )', __dir__]).strip
+
+  def node_require(script)
+    # Resolve script with node to allow for hoisting
+    require Pod::Executable.execute_command('node', ['-p',
+      "require.resolve(
+        '#{script}',
+        {paths: [process.argv[1]]},
+      )", __dir__]).strip
+  end
+  
+
+  node_require('react-native-permissions/scripts/setup.rb')
+
+
+platform :ios,  min_ios_version_supported
+
+prepare_react_native_project!
+
+setup_permissions([
+  # 'Camera',
+  # Add other permissions you want to use
+  # 'Microphone',
+  # 'LocationAlways',
+  'Contacts',
+  # 'Calendars',
+  # etc.
+])
+
+# Enable frameworks if specified
+linkage = ENV['USE_FRAMEWORKS']
+if linkage != nil
+  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+end
+
+target 'ReferralApp' do
+  config = use_native_modules!
+
+  # Firebase with modular headers for better compatibility
+  pod 'Firebase', :modular_headers => true
+  pod 'FirebaseCoreInternal', :modular_headers => true
+  pod 'GoogleUtilities', :modular_headers => true
+  pod 'FirebaseCore', :modular_headers => true
+
+  # Permissions and other pods
+  # permissions_path = '../node_modules/react-native-permissions/ios'
+  # pod 'Permission-Contacts', :path => "#{permissions_path}/Contacts"
+  # pod 'react-native-contacts', :path => '../node_modules/react-native-contacts'
+  pod 'RNReanimated', :path => '../node_modules/react-native-reanimated'
+
+  # React Native integration
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :app_path => "#{Pod::Config.instance.installation_root}/..",
+    # :hermes_enabled => true
+  )
+
+  # Add tests target
+  target 'ReferralAppTests' do
+    inherit! :complete
+    # Pods for testing
+  end
+
+  # Post-install script
+  post_install do |installer|
+    # Ensure react_native_pods.rb post-install hooks run properly
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false,
+    )
+
+    # # Additional script to fix compatibility with iOS 14+ builds
+    # installer.pods_project.targets.each do |target|
+    #   target.build_configurations.each do |config|
+    #     config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'arm64'
+    #   end
+    # end
+  end
+
+  # use_flipper!({ 'Flipper' => '0.162.0' }) # Or your Flipper version
+  # post_install do |installer|
+  #   flipper_post_install(installer)
+  #   installer.pods_project.targets.each do |target|
+  #     target.build_configurations.each do |config|
+  #       if config.name == 'Release'
+  #         config.build_settings['DEBUG_INFORMATION_FORMAT'] = 'dwarf'
+  #       end
+  #     end
+  #   end
+  # end
+end
+
+
+# # Resolve react_native_pods.rb with node to allow for hoisting
+# require Pod::Executable.execute_command('node', ['-p',
+#   'require.resolve(
+#     "react-native/scripts/react_native_pods.rb",
+#     {paths: [process.argv[1]]},
+#   )', __dir__]).strip
+
+# platform :ios, min_ios_version_supported
+
+# prepare_react_native_project!
+ 
+# linkage = ENV['USE_FRAMEWORKS']
+# if linkage != nil
+#   Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+#   use_frameworks! :linkage => linkage.to_sym
+# end
+
+# target 'ReferralApp' do
+#   config = use_native_modules!
+
+#   pod 'Firebase', :modular_headers => true
+#   pod 'FirebaseCoreInternal', :modular_headers => true
+#   pod 'GoogleUtilities', :modular_headers => true
+#   pod 'FirebaseCore', :modular_headers => true
+
+#   permissions_path = '../node_modules/react-native-permissions/ios'
+#   pod 'Permission-Contacts', :path => "#{permissions_path}/Contacts"
+#   pod 'react-native-contacts', :path => '../node_modules/react-native-contacts'
+#   pod 'RNReanimated', :path => '../node_modules/react-native-reanimated'
+
+#   use_react_native!(
+#     :path => config[:reactNativePath],
+#     # An absolute path to your application root.
+#     :app_path => "#{Pod::Config.instance.installation_root}/.."
+#   )
+
+#   target 'ReferralAppTests' do
+#     inherit! :complete
+#     # Pods for testing
+#   end
+
+#   post_install do |installer|
+#     # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
+#     react_native_post_install(
+#       installer,
+#       config[:reactNativePath],
+#       :mac_catalyst_enabled => false,
+#       # :ccache_enabled => true
+#     )
+#   end
+# end

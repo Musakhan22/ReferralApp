@@ -1,0 +1,82 @@
+import NetInfo from '@react-native-community/netinfo';
+import React, { createContext, useContext, useEffect, useState } from 'react';
+import { appIcons } from '../exporter';
+
+export const checkConnected = () => {
+  return NetInfo.fetch().then(state => {
+    return state.isConnected;
+  });
+};
+const OnlineStatusContext = createContext(true);
+export const OnlineStatusProvider = ({children}) => {
+  const [isOffline, setOfflineStatus] = useState(false);
+
+  useEffect(() => {
+    const removeNetInfoSubscription = NetInfo.addEventListener(state => {
+      const offline = !(state.isConnected && state.isInternetReachable);
+      setOfflineStatus(offline);
+    });
+    return () => removeNetInfoSubscription();
+  }, []);
+  return (
+    <OnlineStatusContext.Provider value={isOffline}>
+      {children}
+    </OnlineStatusContext.Provider>
+  );
+};
+export const useOnlineStatus = () => {
+  const store = useContext(OnlineStatusContext);
+  return store;
+};
+export const capitalizeFirstLetter = string => {
+  return string?.charAt(0)?.toUpperCase() + string?.slice(1);
+};
+export const responseValidator = (response, errorMsg) => {
+  let errorCode = response;
+  if (errorCode === 401) {
+    if (errorMsg?.error) {
+      const msg = errorMsg?.error[0];
+      return msg;
+    } else {
+      return 'Something went wrong!';
+    }
+  } else if (errorCode === 400) {
+    if (errorMsg?.error) {
+      const msg = errorMsg?.error[0];
+      return msg;
+    } else {
+      return 'Something went wrong!';
+    }
+  } else if (errorCode === 404) {
+    if (errorMsg?.error) {
+      const msg = errorMsg?.error[0];
+      return msg;
+    } else {
+      return 'Something went wrong!';
+    }
+  } else if (errorCode === 500) {
+    if (errorMsg?.error) {
+      const msg = errorMsg?.error[0];
+      return msg;
+    } else {
+      return 'Internal Server Error Please Try Again!';
+    }
+  } else {
+  }
+};
+
+export const checkBrand = name => {
+  if (name === 'Visa') {
+    return appIcons.blueBg;
+  } else if (name === 'Master') {
+    return appIcons.orangeBg;
+  }
+};
+
+export const removeSpecialChar = str => {
+  if (str === null || str === undefined) {
+    return '';
+  }
+  const cleanText = str?.replace(/[^a-zA-Z0-9 ]/g, ' ').trim();
+  return cleanText;
+};

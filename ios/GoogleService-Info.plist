@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>556152839270-lkh6061ur658m0mvncuugpp4rk1sr95u.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.556152839270-lkh6061ur658m0mvncuugpp4rk1sr95u</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>556152839270-9tlmtn6vn638tiq4dusi4g2fo1g9rlpk.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBXdTOoxyf9WsYtLCAeS8DJBYZ5VbBrsag</string>
+	<key>GCM_SENDER_ID</key>
+	<string>556152839270</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.refferalpro.refferalpro</string>
+	<key>PROJECT_ID</key>
+	<string>referral-pro-e7b0f</string>
+	<key>STORAGE_BUCKET</key>
+	<string>referral-pro-e7b0f.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:556152839270:ios:91be5fbd352a9628f721a7</string>
+</dict>
+</plist>

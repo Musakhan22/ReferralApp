@@ -1,0 +1,1113 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* ReferralAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* ReferralAppTests.m */; };
+		035D6CEF45C541FEA7480A11 /* OpenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4E01B2BFF6C34DAC8CA89D37 /* OpenSans-Bold.ttf */; };
+		03DC9E01837F42188158CB5F /* Inter-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2CF3C1F4437940548ACA54EA /* Inter-Regular.ttf */; };
+		06603445D65B44FA8AE23DC7 /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9FE17653D54488D9ABB8CE2 /* Poppins-SemiBold.ttf */; };
+		0A74C9582ABF40D2A2F2F0CC /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 33857038E63B4FAEBCED477C /* Montserrat-Medium.ttf */; };
+		12BE7A7C6D0F4FEE9D3BBC27 /* Poppins-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4F642ACF8B1F4C239AB67EC5 /* Poppins-ExtraLightItalic.ttf */; };
+		135EFA3044CD4551B1E89761 /* Comfortaa-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0FA73A333D1D47338295C706 /* Comfortaa-Light.ttf */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		1893525A311B47E5857677CC /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3557A9F1DA794892ABABD760 /* Montserrat-Bold.ttf */; };
+		1E0D2B5581A24717310F7904 /* libPods-ReferralApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 28A4384EAC048F47AD4C7B27 /* libPods-ReferralApp.a */; };
+		1F1D05D00CE047748DDAE6E9 /* OpenSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 665215362A7A4A79978E942C /* OpenSans-SemiBold.ttf */; };
+		20DFA9A04BBD478D9BB1A34A /* Poppins-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CBE0CA2B597D4EBBB115EB49 /* Poppins-BoldItalic.ttf */; };
+		23E7BA53108C4F16A7D02450 /* Inter-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8C5F4AD20DEF4143BE518963 /* Inter-Thin.ttf */; };
+		2644A38DB9224DA194A66EDD /* Karla-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0766162D7E5E444E942D46B7 /* Karla-SemiBoldItalic.ttf */; };
+		284EB85D3910413D823DCCE0 /* Karla-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 35C4ACE3A771400D977AC1D3 /* Karla-ExtraLightItalic.ttf */; };
+		2C8FC834A0954714B863E4CC /* Karla-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A32676B0EEDA4E929D581E54 /* Karla-Light.ttf */; };
+		2CE707868CDC4C948E368CAC /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 347F0D22A201432EA19414B4 /* Poppins-ExtraBold.ttf */; };
+		2D5D56FAD12942F19198A39F /* Inter-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A55FE5F8B8374FC18DA51FFA /* Inter-Black.ttf */; };
+		3600DF317C974926AF45D24E /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6888DCDDFDCC4C77B4441C1D /* Montserrat-Light.ttf */; };
+		37BC569A188F4296B40B6D11 /* OpenSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B2955B3FD2DB43EDA9C205BD /* OpenSans-ExtraBold.ttf */; };
+		3E7FFD3F613E47A7AA9A9516 /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2ECD2BCE40184E1A8937457A /* Poppins-Bold.ttf */; };
+		40BD4E1DBE5C4CE3AD395B10 /* OpenSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D45B3373F8574608A0347E52 /* OpenSans-Regular.ttf */; };
+		40FB04CF0B7B4A0E8FD2F4BA /* Karla-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8B0FEB9B6234176A96687FF /* Karla-ExtraLight.ttf */; };
+		42D20EBB826A4A028846D63E /* Inter-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3CB10FB9FA14222A9EE1248 /* Inter-ExtraBold.ttf */; };
+		45F2773A5E5E4545B2BC012E /* Comfortaa-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EF6D9A8C2FDD46A5861EF669 /* Comfortaa-Bold.ttf */; };
+		4CDDA44A67984878A619DA92 /* Karla-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 01EA1530E8FE47D3A7F8C586 /* Karla-BoldItalic.ttf */; };
+		4E1F0FF928A81AB000213424 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4E1F0FF828A81AB000213424 /* StoreKit.framework */; };
+		4E2AFA30E30F41949CFD25B3 /* OpenSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AFA5CC27BCF941409FA41F5E /* OpenSans-Italic.ttf */; };
+		4E6B79B228D4C65500307327 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4E6B79B128D4C65500307327 /* GoogleService-Info.plist */; };
+		4EB75DC42876E4DD006F5E44 /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EB75DC32876E4DD006F5E44 /* File.swift */; };
+		52542C052CF52A1300CF065A /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 52542C042CF52A1300CF065A /* assets */; };
+		5344E0CE59C5566461720FA3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DD30CD9360AD92BCBA756E38 /* PrivacyInfo.xcprivacy */; };
+		56970D098BA14DB0AD35FFDB /* OpenSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CE57B959AF6244EEAE6644D1 /* OpenSans-LightItalic.ttf */; };
+		5C44DA3A01EE4051863C9468 /* Poppins-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BB696D9292714AA892D8E782 /* Poppins-BlackItalic.ttf */; };
+		5F06F41047FA41C98774CD99 /* Poppins-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CFCD0B8A265F4490B0BFF5CB /* Poppins-ExtraLight.ttf */; };
+		5F159FAF07794299954DFFB6 /* Inter-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3BFC5B6BBA0541D5A6195FA8 /* Inter-ExtraLight.ttf */; };
+		6005880433BC4EB9AF09F372 /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4021E5BD46584DD18005BB7E /* Montserrat-ExtraBoldItalic.ttf */; };
+		6CCC2F01AEB2406AB7AD4539 /* OpenSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B6576F4990C044FEBC39B3A8 /* OpenSans-BoldItalic.ttf */; };
+		76BC064515594D8D9FC3F59D /* Poppins-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D9645083AFEF46FEACAC60AC /* Poppins-Black.ttf */; };
+		77E0CD48ED974F069F8A5044 /* OpenSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 45106E12B5084DF6AE0920FE /* OpenSans-Medium.ttf */; };
+		7B20B8069FD74602A458678B /* OpenSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D62829ACD744348B6283168 /* OpenSans-ExtraBoldItalic.ttf */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84346A381D044C3D93C95449 /* Karla-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B5CF143C35E6438081AAADFB /* Karla-MediumItalic.ttf */; };
+		85A9CE44ECFF4286ADC80347 /* OpenSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ABBAB398E0F741A39513E7BD /* OpenSans-MediumItalic.ttf */; };
+		8A833C3222334832B0E644C1 /* Inter-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F36F3A03C83E4091B74271EA /* Inter-SemiBold.ttf */; };
+		8B8E45E08E934D91A1CC450C /* Karla-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8046B602F3324D15AEBEF5CC /* Karla-Regular.ttf */; };
+		9001E99CE7C64FFA94A85FFF /* Karla-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F5054DB2270A4359B4CA5E5D /* Karla-Bold.ttf */; };
+		934D540955AA48369EF8C675 /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1A6EEFCC8E984FD1932A0712 /* Montserrat-Black.ttf */; };
+		99DA5ED00DB14199BA7C4AF5 /* Karla-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 25A1E0402F334117B6B5B645 /* Karla-ExtraBoldItalic.ttf */; };
+		9BBD92E3CC324AF0AC416A4E /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EB1E2D4397BF493BA863A19A /* Montserrat-ExtraLightItalic.ttf */; };
+		9D17641D969548DA81C22876 /* Inter-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 924C21DD6F9D407C8482A467 /* Inter-Medium.ttf */; };
+		A142EC979487459DA251D28F /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 97366727201D4C44BF992B1A /* Montserrat-ExtraLight.ttf */; };
+		A1DB5E2FE1844167B0020137 /* Karla-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1CAF75F6ACD4D8E8CDB335E /* Karla-Medium.ttf */; };
+		A2C654A6E0CF4BF98C37E748 /* Montserrat-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 278A8DDD4CEC4A56B69DA7A9 /* Montserrat-BlackItalic.ttf */; };
+		A353D00940C3415DB7DCF2BC /* Montserrat-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2A251061EF4A41069D7E5A16 /* Montserrat-SemiBoldItalic.ttf */; };
+		A500013CC283418C8F7DC677 /* Poppins-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6E47689A7244DAD89E33FEF /* Poppins-Light.ttf */; };
+		AAC0C150D65C4270AC1418CA /* Poppins-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2F02C96B425C4199983005E5 /* Poppins-LightItalic.ttf */; };
+		ADB69D18A4514CBA85CBA25C /* Karla-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E66DC0DBC2024496A935F68E /* Karla-Italic.ttf */; };
+		B177FF15B80B499CB631413F /* Inter-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 194694573B0A4730AFBFDF12 /* Inter-Light.ttf */; };
+		B2EF481EB2454E4C82ABCEE6 /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1337CA10A68943F38E392EFE /* Montserrat-Italic.ttf */; };
+		B331F03F6E934B96A8A8D964 /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3897DA6325624E7DBBEDF410 /* Montserrat-Regular.ttf */; };
+		B897A293C03344AAB6112AE5 /* Poppins-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4CC43D5678C241BB83608B16 /* Poppins-Italic.ttf */; };
+		BB003F21F58947418752B8BD /* OpenSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 984B837B85EB4E18AB6F3D8B /* OpenSans-SemiBoldItalic.ttf */; };
+		BC5F8286A26140499628242D /* Karla-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5BBD2DC6858A4D039F044704 /* Karla-SemiBold.ttf */; };
+		C0E8D8266A0D49BBA82CA563 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8E99E6E98A794F2D83ECDA4E /* Montserrat-SemiBold.ttf */; };
+		C2098B1D6F22479DBF2ED8A6 /* Karla-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 471B767DD76C4B3F966757F3 /* Karla-LightItalic.ttf */; };
+		C35B84722FCA41E68219C7E3 /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7D4CC5E6901240298D3FEE55 /* Montserrat-LightItalic.ttf */; };
+		C3FDCB312295457794296606 /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 37E0CF441D6B4151A4367B32 /* Montserrat-ExtraBold.ttf */; };
+		C4B0A0A6318E489AA7911EBE /* Montserrat-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3980460749294230B1E5FC98 /* Montserrat-Thin.ttf */; };
+		C6C4D9D10858457BBF196A48 /* Poppins-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EA4BC0FD632B471385B6EDB6 /* Poppins-ExtraBoldItalic.ttf */; };
+		C891D58F7B1B48D6A21C7CF4 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FB895CBACF5042BFA5C701D0 /* Poppins-Regular.ttf */; };
+		CEB876A909854195BEDD2BF2 /* Karla-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 54E1A3D8D0F842D896EB6AA2 /* Karla-ExtraBold.ttf */; };
+		D108097F9F0D679D0B813AC4 /* libPods-ReferralApp-ReferralAppTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F1A0EC617E941E1D273913C1 /* libPods-ReferralApp-ReferralAppTests.a */; };
+		D3196CE51CD245E788BFBEE1 /* Poppins-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2F683CF6FD1948AE82137DD5 /* Poppins-MediumItalic.ttf */; };
+		D5F68F36BF2B443F8529587F /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 554185C44A1A4707B3218031 /* Poppins-Medium.ttf */; };
+		DE6C73AFA2674D4091F08979 /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3F2ED5AADE824643A48A0A24 /* Inter-Bold.ttf */; };
+		E55BA86DAE7043199ED41052 /* Comfortaa-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0FF87E203C1A46BDB33C3B0B /* Comfortaa-Regular.ttf */; };
+		E6746269E4E14003983DE523 /* Poppins-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 471FBED25C5241C5965C3A7A /* Poppins-Thin.ttf */; };
+		E674F11164A94969BE25A761 /* Poppins-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2C8AA015379C432687DC3B59 /* Poppins-ThinItalic.ttf */; };
+		E7B1E562383F430F8084C49D /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6BEC7BD529404498A3D211ED /* Montserrat-BoldItalic.ttf */; };
+		EF253C0C44C641F3BBB32B7F /* Montserrat-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D04B28D12F9E4EA48E3951D3 /* Montserrat-MediumItalic.ttf */; };
+		EFFA17B6536240C18D594CA3 /* Montserrat-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C7FE1085171E40F9AD1B23F5 /* Montserrat-ThinItalic.ttf */; };
+		F8691BDB54E34B5F9B522DF5 /* Poppins-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 72766D7F6F2E41F38794CE5F /* Poppins-SemiBoldItalic.ttf */; };
+		FA3FC8922D89EACE00C63282 /* Configuration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = FA3FC8912D89EACE00C63282 /* Configuration.storekit */; };
+		FCBC224B7EA64034A72BC2AA /* OpenSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 042836FD0E6F45D093746994 /* OpenSans-Light.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = ReferralApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* ReferralAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReferralAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* ReferralAppTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ReferralAppTests.m; sourceTree = "<group>"; };
+		01EA1530E8FE47D3A7F8C586 /* Karla-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-BoldItalic.ttf"; path = "../src/assets/fonts/Karla-BoldItalic.ttf"; sourceTree = "<group>"; };
+		042836FD0E6F45D093746994 /* OpenSans-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-Light.ttf"; path = "../src/assets/fonts/OpenSans-Light.ttf"; sourceTree = "<group>"; };
+		0766162D7E5E444E942D46B7 /* Karla-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-SemiBoldItalic.ttf"; path = "../src/assets/fonts/Karla-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		0FA73A333D1D47338295C706 /* Comfortaa-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Comfortaa-Light.ttf"; path = "../src/assets/fonts/Comfortaa-Light.ttf"; sourceTree = "<group>"; };
+		0FF87E203C1A46BDB33C3B0B /* Comfortaa-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Comfortaa-Regular.ttf"; path = "../src/assets/fonts/Comfortaa-Regular.ttf"; sourceTree = "<group>"; };
+		12B08E6EE2BA37909B2DF5BD /* Pods-ReferralApp-ReferralAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReferralApp-ReferralAppTests.release.xcconfig"; path = "Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests.release.xcconfig"; sourceTree = "<group>"; };
+		1337CA10A68943F38E392EFE /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Italic.ttf"; path = "../src/assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* ReferralApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReferralApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = ReferralApp/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = ReferralApp/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ReferralApp/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ReferralApp/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ReferralApp/main.m; sourceTree = "<group>"; };
+		178671756F3443E0A35B342A /* Zocial.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Zocial.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Zocial.ttf"; sourceTree = "<group>"; };
+		194694573B0A4730AFBFDF12 /* Inter-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Light.ttf"; path = "../src/assets/fonts/Inter-Light.ttf"; sourceTree = "<group>"; };
+		1A6EEFCC8E984FD1932A0712 /* Montserrat-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Black.ttf"; path = "../src/assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; };
+		25A1E0402F334117B6B5B645 /* Karla-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/Karla-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		2635A9C4277A4EEBAAB89332 /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = FontAwesome5_Regular.ttf; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf"; sourceTree = "<group>"; };
+		278A8DDD4CEC4A56B69DA7A9 /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BlackItalic.ttf"; path = "../src/assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; };
+		28A4384EAC048F47AD4C7B27 /* libPods-ReferralApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReferralApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A251061EF4A41069D7E5A16 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		2AB1D08A598A458383394169 /* Fontisto.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Fontisto.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Fontisto.ttf"; sourceTree = "<group>"; };
+		2C8AA015379C432687DC3B59 /* Poppins-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ThinItalic.ttf"; path = "../src/assets/fonts/Poppins-ThinItalic.ttf"; sourceTree = "<group>"; };
+		2CF3C1F4437940548ACA54EA /* Inter-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Regular.ttf"; path = "../src/assets/fonts/Inter-Regular.ttf"; sourceTree = "<group>"; };
+		2DF9491CE5D644DE807F6AB7 /* Foundation.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Foundation.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Foundation.ttf"; sourceTree = "<group>"; };
+		2ECD2BCE40184E1A8937457A /* Poppins-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Bold.ttf"; path = "../src/assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; };
+		2F02C96B425C4199983005E5 /* Poppins-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-LightItalic.ttf"; path = "../src/assets/fonts/Poppins-LightItalic.ttf"; sourceTree = "<group>"; };
+		2F683CF6FD1948AE82137DD5 /* Poppins-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-MediumItalic.ttf"; path = "../src/assets/fonts/Poppins-MediumItalic.ttf"; sourceTree = "<group>"; };
+		33857038E63B4FAEBCED477C /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../src/assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		347F0D22A201432EA19414B4 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBold.ttf"; path = "../src/assets/fonts/Poppins-ExtraBold.ttf"; sourceTree = "<group>"; };
+		3557A9F1DA794892ABABD760 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../src/assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		35C4ACE3A771400D977AC1D3 /* Karla-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-ExtraLightItalic.ttf"; path = "../src/assets/fonts/Karla-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		37E0CF441D6B4151A4367B32 /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBold.ttf"; path = "../src/assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; };
+		3897DA6325624E7DBBEDF410 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../src/assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+		3980460749294230B1E5FC98 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Thin.ttf"; path = "../src/assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; };
+		3BFC5B6BBA0541D5A6195FA8 /* Inter-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-ExtraLight.ttf"; path = "../src/assets/fonts/Inter-ExtraLight.ttf"; sourceTree = "<group>"; };
+		3EA2AF837B2F45AB8E7E80A6 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = MaterialCommunityIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; };
+		3F2ED5AADE824643A48A0A24 /* Inter-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Bold.ttf"; path = "../src/assets/fonts/Inter-Bold.ttf"; sourceTree = "<group>"; };
+		4021E5BD46584DD18005BB7E /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		41DA42648F0A48149057F099 /* FontAwesome.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = FontAwesome.ttf; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf"; sourceTree = "<group>"; };
+		450333C82BDB41C5BCA6B315 /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = FontAwesome5_Solid.ttf; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf"; sourceTree = "<group>"; };
+		45106E12B5084DF6AE0920FE /* OpenSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-Medium.ttf"; path = "../src/assets/fonts/OpenSans-Medium.ttf"; sourceTree = "<group>"; };
+		471B767DD76C4B3F966757F3 /* Karla-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-LightItalic.ttf"; path = "../src/assets/fonts/Karla-LightItalic.ttf"; sourceTree = "<group>"; };
+		471FBED25C5241C5965C3A7A /* Poppins-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Thin.ttf"; path = "../src/assets/fonts/Poppins-Thin.ttf"; sourceTree = "<group>"; };
+		4CC43D5678C241BB83608B16 /* Poppins-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Italic.ttf"; path = "../src/assets/fonts/Poppins-Italic.ttf"; sourceTree = "<group>"; };
+		4E01B2BFF6C34DAC8CA89D37 /* OpenSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-Bold.ttf"; path = "../src/assets/fonts/OpenSans-Bold.ttf"; sourceTree = "<group>"; };
+		4E178D63288AE014006EE39E /* ReferralApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = ReferralApp.entitlements; path = ReferralApp/ReferralApp.entitlements; sourceTree = "<group>"; };
+		4E1F0FF828A81AB000213424 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		4E6B79B128D4C65500307327 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		4EB75DC22876E4DC006F5E44 /* ReferralApp-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ReferralApp-Bridging-Header.h"; sourceTree = "<group>"; };
+		4EB75DC32876E4DD006F5E44 /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		4F642ACF8B1F4C239AB67EC5 /* Poppins-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraLightItalic.ttf"; path = "../src/assets/fonts/Poppins-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		52542C042CF52A1300CF065A /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		528889102CFD1C1200B55685 /* main.jsbundle */ = {isa = PBXFileReference; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
+		52A562D4141A43CB9AC40DE6 /* Entypo.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Entypo.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Entypo.ttf"; sourceTree = "<group>"; };
+		54B73A8F6CB948A48A13247D /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = FontAwesome5_Brands.ttf; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf"; sourceTree = "<group>"; };
+		54DDC41C424541AD8433C3D3 /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = SimpleLineIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf"; sourceTree = "<group>"; };
+		54E1A3D8D0F842D896EB6AA2 /* Karla-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-ExtraBold.ttf"; path = "../src/assets/fonts/Karla-ExtraBold.ttf"; sourceTree = "<group>"; };
+		554185C44A1A4707B3218031 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Medium.ttf"; path = "../src/assets/fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; };
+		5BBD2DC6858A4D039F044704 /* Karla-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-SemiBold.ttf"; path = "../src/assets/fonts/Karla-SemiBold.ttf"; sourceTree = "<group>"; };
+		665215362A7A4A79978E942C /* OpenSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-SemiBold.ttf"; path = "../src/assets/fonts/OpenSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		6888DCDDFDCC4C77B4441C1D /* Montserrat-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Light.ttf"; path = "../src/assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; };
+		6BEC7BD529404498A3D211ED /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; };
+		6D62829ACD744348B6283168 /* OpenSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/OpenSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		72766D7F6F2E41F38794CE5F /* Poppins-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBoldItalic.ttf"; path = "../src/assets/fonts/Poppins-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		7D4CC5E6901240298D3FEE55 /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-LightItalic.ttf"; path = "../src/assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; };
+		8046B602F3324D15AEBEF5CC /* Karla-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-Regular.ttf"; path = "../src/assets/fonts/Karla-Regular.ttf"; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ReferralApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8C5F4AD20DEF4143BE518963 /* Inter-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Thin.ttf"; path = "../src/assets/fonts/Inter-Thin.ttf"; sourceTree = "<group>"; };
+		8E99E6E98A794F2D83ECDA4E /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../src/assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		8EC2FE8660E8440CAED595D4 /* Octicons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Octicons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Octicons.ttf"; sourceTree = "<group>"; };
+		924C21DD6F9D407C8482A467 /* Inter-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Medium.ttf"; path = "../src/assets/fonts/Inter-Medium.ttf"; sourceTree = "<group>"; };
+		97366727201D4C44BF992B1A /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLight.ttf"; path = "../src/assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; };
+		984B837B85EB4E18AB6F3D8B /* OpenSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-SemiBoldItalic.ttf"; path = "../src/assets/fonts/OpenSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		A32676B0EEDA4E929D581E54 /* Karla-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-Light.ttf"; path = "../src/assets/fonts/Karla-Light.ttf"; sourceTree = "<group>"; };
+		A55FE5F8B8374FC18DA51FFA /* Inter-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-Black.ttf"; path = "../src/assets/fonts/Inter-Black.ttf"; sourceTree = "<group>"; };
+		A8CAF7F726BBB72C52CEA71C /* Pods-ReferralApp-ReferralAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReferralApp-ReferralAppTests.debug.xcconfig"; path = "Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		AB9A8C1625EB74451C69FC5B /* Pods-ReferralApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReferralApp.debug.xcconfig"; path = "Target Support Files/Pods-ReferralApp/Pods-ReferralApp.debug.xcconfig"; sourceTree = "<group>"; };
+		ABBAB398E0F741A39513E7BD /* OpenSans-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-MediumItalic.ttf"; path = "../src/assets/fonts/OpenSans-MediumItalic.ttf"; sourceTree = "<group>"; };
+		AFA5CC27BCF941409FA41F5E /* OpenSans-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-Italic.ttf"; path = "../src/assets/fonts/OpenSans-Italic.ttf"; sourceTree = "<group>"; };
+		B2955B3FD2DB43EDA9C205BD /* OpenSans-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-ExtraBold.ttf"; path = "../src/assets/fonts/OpenSans-ExtraBold.ttf"; sourceTree = "<group>"; };
+		B5CF143C35E6438081AAADFB /* Karla-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-MediumItalic.ttf"; path = "../src/assets/fonts/Karla-MediumItalic.ttf"; sourceTree = "<group>"; };
+		B6576F4990C044FEBC39B3A8 /* OpenSans-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-BoldItalic.ttf"; path = "../src/assets/fonts/OpenSans-BoldItalic.ttf"; sourceTree = "<group>"; };
+		B8B0FEB9B6234176A96687FF /* Karla-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-ExtraLight.ttf"; path = "../src/assets/fonts/Karla-ExtraLight.ttf"; sourceTree = "<group>"; };
+		BB696D9292714AA892D8E782 /* Poppins-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-BlackItalic.ttf"; path = "../src/assets/fonts/Poppins-BlackItalic.ttf"; sourceTree = "<group>"; };
+		C04810E2578499BFDFED50CD /* Pods-ReferralApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReferralApp.release.xcconfig"; path = "Target Support Files/Pods-ReferralApp/Pods-ReferralApp.release.xcconfig"; sourceTree = "<group>"; };
+		C7FE1085171E40F9AD1B23F5 /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ThinItalic.ttf"; path = "../src/assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; };
+		C924C8463F454C5689941E3B /* Ionicons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Ionicons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Ionicons.ttf"; sourceTree = "<group>"; };
+		C9FE17653D54488D9ABB8CE2 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBold.ttf"; path = "../src/assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		CBE0CA2B597D4EBBB115EB49 /* Poppins-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-BoldItalic.ttf"; path = "../src/assets/fonts/Poppins-BoldItalic.ttf"; sourceTree = "<group>"; };
+		CCBC6F6E70644F78A8902609 /* EvilIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = EvilIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf"; sourceTree = "<group>"; };
+		CE57B959AF6244EEAE6644D1 /* OpenSans-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-LightItalic.ttf"; path = "../src/assets/fonts/OpenSans-LightItalic.ttf"; sourceTree = "<group>"; };
+		CF7942B1FE8647F9918AD1E1 /* MaterialIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = MaterialIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; };
+		CFCD0B8A265F4490B0BFF5CB /* Poppins-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraLight.ttf"; path = "../src/assets/fonts/Poppins-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D04B28D12F9E4EA48E3951D3 /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-MediumItalic.ttf"; path = "../src/assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D1CAF75F6ACD4D8E8CDB335E /* Karla-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-Medium.ttf"; path = "../src/assets/fonts/Karla-Medium.ttf"; sourceTree = "<group>"; };
+		D45B3373F8574608A0347E52 /* OpenSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "OpenSans-Regular.ttf"; path = "../src/assets/fonts/OpenSans-Regular.ttf"; sourceTree = "<group>"; };
+		D6E47689A7244DAD89E33FEF /* Poppins-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Light.ttf"; path = "../src/assets/fonts/Poppins-Light.ttf"; sourceTree = "<group>"; };
+		D9645083AFEF46FEACAC60AC /* Poppins-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Black.ttf"; path = "../src/assets/fonts/Poppins-Black.ttf"; sourceTree = "<group>"; };
+		DD30CD9360AD92BCBA756E38 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = ReferralApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E0742A9CA5864AC9B0814EF1 /* Feather.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Feather.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Feather.ttf"; sourceTree = "<group>"; };
+		E3CB10FB9FA14222A9EE1248 /* Inter-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-ExtraBold.ttf"; path = "../src/assets/fonts/Inter-ExtraBold.ttf"; sourceTree = "<group>"; };
+		E66DC0DBC2024496A935F68E /* Karla-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-Italic.ttf"; path = "../src/assets/fonts/Karla-Italic.ttf"; sourceTree = "<group>"; };
+		EA4BC0FD632B471385B6EDB6 /* Poppins-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/Poppins-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		EB1E2D4397BF493BA863A19A /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLightItalic.ttf"; path = "../src/assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		EF6D9A8C2FDD46A5861EF669 /* Comfortaa-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Comfortaa-Bold.ttf"; path = "../src/assets/fonts/Comfortaa-Bold.ttf"; sourceTree = "<group>"; };
+		F0BA4BA2104C4B40861215BF /* AntDesign.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = AntDesign.ttf; path = "../node_modules/react-native-vector-icons/Fonts/AntDesign.ttf"; sourceTree = "<group>"; };
+		F1A0EC617E941E1D273913C1 /* libPods-ReferralApp-ReferralAppTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReferralApp-ReferralAppTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F36F3A03C83E4091B74271EA /* Inter-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter-SemiBold.ttf"; path = "../src/assets/fonts/Inter-SemiBold.ttf"; sourceTree = "<group>"; };
+		F5054DB2270A4359B4CA5E5D /* Karla-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Karla-Bold.ttf"; path = "../src/assets/fonts/Karla-Bold.ttf"; sourceTree = "<group>"; };
+		FA3FC8912D89EACE00C63282 /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		FB895CBACF5042BFA5C701D0 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Regular.ttf"; path = "../src/assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D108097F9F0D679D0B813AC4 /* libPods-ReferralApp-ReferralAppTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E1F0FF928A81AB000213424 /* StoreKit.framework in Frameworks */,
+				1E0D2B5581A24717310F7904 /* libPods-ReferralApp.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* ReferralAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* ReferralAppTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = ReferralAppTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		0EBE9230DB2E4B6BA00CDF60 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EF6D9A8C2FDD46A5861EF669 /* Comfortaa-Bold.ttf */,
+				0FA73A333D1D47338295C706 /* Comfortaa-Light.ttf */,
+				0FF87E203C1A46BDB33C3B0B /* Comfortaa-Regular.ttf */,
+				A55FE5F8B8374FC18DA51FFA /* Inter-Black.ttf */,
+				3F2ED5AADE824643A48A0A24 /* Inter-Bold.ttf */,
+				E3CB10FB9FA14222A9EE1248 /* Inter-ExtraBold.ttf */,
+				3BFC5B6BBA0541D5A6195FA8 /* Inter-ExtraLight.ttf */,
+				194694573B0A4730AFBFDF12 /* Inter-Light.ttf */,
+				924C21DD6F9D407C8482A467 /* Inter-Medium.ttf */,
+				2CF3C1F4437940548ACA54EA /* Inter-Regular.ttf */,
+				F36F3A03C83E4091B74271EA /* Inter-SemiBold.ttf */,
+				8C5F4AD20DEF4143BE518963 /* Inter-Thin.ttf */,
+				F5054DB2270A4359B4CA5E5D /* Karla-Bold.ttf */,
+				01EA1530E8FE47D3A7F8C586 /* Karla-BoldItalic.ttf */,
+				54E1A3D8D0F842D896EB6AA2 /* Karla-ExtraBold.ttf */,
+				25A1E0402F334117B6B5B645 /* Karla-ExtraBoldItalic.ttf */,
+				B8B0FEB9B6234176A96687FF /* Karla-ExtraLight.ttf */,
+				35C4ACE3A771400D977AC1D3 /* Karla-ExtraLightItalic.ttf */,
+				E66DC0DBC2024496A935F68E /* Karla-Italic.ttf */,
+				A32676B0EEDA4E929D581E54 /* Karla-Light.ttf */,
+				471B767DD76C4B3F966757F3 /* Karla-LightItalic.ttf */,
+				D1CAF75F6ACD4D8E8CDB335E /* Karla-Medium.ttf */,
+				B5CF143C35E6438081AAADFB /* Karla-MediumItalic.ttf */,
+				8046B602F3324D15AEBEF5CC /* Karla-Regular.ttf */,
+				5BBD2DC6858A4D039F044704 /* Karla-SemiBold.ttf */,
+				0766162D7E5E444E942D46B7 /* Karla-SemiBoldItalic.ttf */,
+				1A6EEFCC8E984FD1932A0712 /* Montserrat-Black.ttf */,
+				278A8DDD4CEC4A56B69DA7A9 /* Montserrat-BlackItalic.ttf */,
+				3557A9F1DA794892ABABD760 /* Montserrat-Bold.ttf */,
+				6BEC7BD529404498A3D211ED /* Montserrat-BoldItalic.ttf */,
+				37E0CF441D6B4151A4367B32 /* Montserrat-ExtraBold.ttf */,
+				4021E5BD46584DD18005BB7E /* Montserrat-ExtraBoldItalic.ttf */,
+				97366727201D4C44BF992B1A /* Montserrat-ExtraLight.ttf */,
+				EB1E2D4397BF493BA863A19A /* Montserrat-ExtraLightItalic.ttf */,
+				1337CA10A68943F38E392EFE /* Montserrat-Italic.ttf */,
+				6888DCDDFDCC4C77B4441C1D /* Montserrat-Light.ttf */,
+				7D4CC5E6901240298D3FEE55 /* Montserrat-LightItalic.ttf */,
+				33857038E63B4FAEBCED477C /* Montserrat-Medium.ttf */,
+				D04B28D12F9E4EA48E3951D3 /* Montserrat-MediumItalic.ttf */,
+				3897DA6325624E7DBBEDF410 /* Montserrat-Regular.ttf */,
+				8E99E6E98A794F2D83ECDA4E /* Montserrat-SemiBold.ttf */,
+				2A251061EF4A41069D7E5A16 /* Montserrat-SemiBoldItalic.ttf */,
+				3980460749294230B1E5FC98 /* Montserrat-Thin.ttf */,
+				C7FE1085171E40F9AD1B23F5 /* Montserrat-ThinItalic.ttf */,
+				4E01B2BFF6C34DAC8CA89D37 /* OpenSans-Bold.ttf */,
+				B6576F4990C044FEBC39B3A8 /* OpenSans-BoldItalic.ttf */,
+				B2955B3FD2DB43EDA9C205BD /* OpenSans-ExtraBold.ttf */,
+				6D62829ACD744348B6283168 /* OpenSans-ExtraBoldItalic.ttf */,
+				AFA5CC27BCF941409FA41F5E /* OpenSans-Italic.ttf */,
+				042836FD0E6F45D093746994 /* OpenSans-Light.ttf */,
+				CE57B959AF6244EEAE6644D1 /* OpenSans-LightItalic.ttf */,
+				45106E12B5084DF6AE0920FE /* OpenSans-Medium.ttf */,
+				ABBAB398E0F741A39513E7BD /* OpenSans-MediumItalic.ttf */,
+				D45B3373F8574608A0347E52 /* OpenSans-Regular.ttf */,
+				665215362A7A4A79978E942C /* OpenSans-SemiBold.ttf */,
+				984B837B85EB4E18AB6F3D8B /* OpenSans-SemiBoldItalic.ttf */,
+				D9645083AFEF46FEACAC60AC /* Poppins-Black.ttf */,
+				BB696D9292714AA892D8E782 /* Poppins-BlackItalic.ttf */,
+				2ECD2BCE40184E1A8937457A /* Poppins-Bold.ttf */,
+				CBE0CA2B597D4EBBB115EB49 /* Poppins-BoldItalic.ttf */,
+				347F0D22A201432EA19414B4 /* Poppins-ExtraBold.ttf */,
+				EA4BC0FD632B471385B6EDB6 /* Poppins-ExtraBoldItalic.ttf */,
+				CFCD0B8A265F4490B0BFF5CB /* Poppins-ExtraLight.ttf */,
+				4F642ACF8B1F4C239AB67EC5 /* Poppins-ExtraLightItalic.ttf */,
+				4CC43D5678C241BB83608B16 /* Poppins-Italic.ttf */,
+				D6E47689A7244DAD89E33FEF /* Poppins-Light.ttf */,
+				2F02C96B425C4199983005E5 /* Poppins-LightItalic.ttf */,
+				554185C44A1A4707B3218031 /* Poppins-Medium.ttf */,
+				2F683CF6FD1948AE82137DD5 /* Poppins-MediumItalic.ttf */,
+				FB895CBACF5042BFA5C701D0 /* Poppins-Regular.ttf */,
+				C9FE17653D54488D9ABB8CE2 /* Poppins-SemiBold.ttf */,
+				72766D7F6F2E41F38794CE5F /* Poppins-SemiBoldItalic.ttf */,
+				471FBED25C5241C5965C3A7A /* Poppins-Thin.ttf */,
+				2C8AA015379C432687DC3B59 /* Poppins-ThinItalic.ttf */,
+				F0BA4BA2104C4B40861215BF /* AntDesign.ttf */,
+				52A562D4141A43CB9AC40DE6 /* Entypo.ttf */,
+				CCBC6F6E70644F78A8902609 /* EvilIcons.ttf */,
+				E0742A9CA5864AC9B0814EF1 /* Feather.ttf */,
+				41DA42648F0A48149057F099 /* FontAwesome.ttf */,
+				54B73A8F6CB948A48A13247D /* FontAwesome5_Brands.ttf */,
+				2635A9C4277A4EEBAAB89332 /* FontAwesome5_Regular.ttf */,
+				450333C82BDB41C5BCA6B315 /* FontAwesome5_Solid.ttf */,
+				2AB1D08A598A458383394169 /* Fontisto.ttf */,
+				2DF9491CE5D644DE807F6AB7 /* Foundation.ttf */,
+				C924C8463F454C5689941E3B /* Ionicons.ttf */,
+				3EA2AF837B2F45AB8E7E80A6 /* MaterialCommunityIcons.ttf */,
+				CF7942B1FE8647F9918AD1E1 /* MaterialIcons.ttf */,
+				8EC2FE8660E8440CAED595D4 /* Octicons.ttf */,
+				54DDC41C424541AD8433C3D3 /* SimpleLineIcons.ttf */,
+				178671756F3443E0A35B342A /* Zocial.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* ReferralApp */ = {
+			isa = PBXGroup;
+			children = (
+				4E6B79B128D4C65500307327 /* GoogleService-Info.plist */,
+				4E178D63288AE014006EE39E /* ReferralApp.entitlements */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				4EB75DC32876E4DD006F5E44 /* File.swift */,
+				4EB75DC22876E4DC006F5E44 /* ReferralApp-Bridging-Header.h */,
+				DD30CD9360AD92BCBA756E38 /* PrivacyInfo.xcprivacy */,
+			);
+			name = ReferralApp;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4E1F0FF828A81AB000213424 /* StoreKit.framework */,
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				28A4384EAC048F47AD4C7B27 /* libPods-ReferralApp.a */,
+				F1A0EC617E941E1D273913C1 /* libPods-ReferralApp-ReferralAppTests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				FA3FC8912D89EACE00C63282 /* Configuration.storekit */,
+				528889102CFD1C1200B55685 /* main.jsbundle */,
+				52542C042CF52A1300CF065A /* assets */,
+				13B07FAE1A68108700A75B9A /* ReferralApp */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* ReferralAppTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				0EBE9230DB2E4B6BA00CDF60 /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* ReferralApp.app */,
+				00E356EE1AD99517003FC87E /* ReferralAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AB9A8C1625EB74451C69FC5B /* Pods-ReferralApp.debug.xcconfig */,
+				C04810E2578499BFDFED50CD /* Pods-ReferralApp.release.xcconfig */,
+				A8CAF7F726BBB72C52CEA71C /* Pods-ReferralApp-ReferralAppTests.debug.xcconfig */,
+				12B08E6EE2BA37909B2DF5BD /* Pods-ReferralApp-ReferralAppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* ReferralAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ReferralAppTests" */;
+			buildPhases = (
+				A0A1FC3010985819B0E82BD2 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				379B764E86ADAC22596BD2DD /* [CP] Embed Pods Frameworks */,
+				39DF976AC93F664216B7F28C /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = ReferralAppTests;
+			productName = ReferralAppTests;
+			productReference = 00E356EE1AD99517003FC87E /* ReferralAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* ReferralApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ReferralApp" */;
+			buildPhases = (
+				46D5FCB32B8491BC955A12E7 /* [CP] Check Pods Manifest.lock */,
+				FD10A7F022414F080027D42C /* Start Packager */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				AE48B1DAF40C1870AFC45125 /* [CP] Embed Pods Frameworks */,
+				855D0E9AB7B56099997D2AC4 /* [CP] Copy Pods Resources */,
+				A3F89A01A8CAF776767A45A8 /* [CP-User] [RNFB] Core Configuration */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReferralApp;
+			productName = ReferralApp;
+			productReference = 13B07F961A680F5B00A75B9A /* ReferralApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1320;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ReferralApp" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* ReferralApp */,
+				00E356ED1AD99517003FC87E /* ReferralAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52542C052CF52A1300CF065A /* assets in Resources */,
+				FA3FC8922D89EACE00C63282 /* Configuration.storekit in Resources */,
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				45F2773A5E5E4545B2BC012E /* Comfortaa-Bold.ttf in Resources */,
+				135EFA3044CD4551B1E89761 /* Comfortaa-Light.ttf in Resources */,
+				E55BA86DAE7043199ED41052 /* Comfortaa-Regular.ttf in Resources */,
+				2D5D56FAD12942F19198A39F /* Inter-Black.ttf in Resources */,
+				DE6C73AFA2674D4091F08979 /* Inter-Bold.ttf in Resources */,
+				42D20EBB826A4A028846D63E /* Inter-ExtraBold.ttf in Resources */,
+				5F159FAF07794299954DFFB6 /* Inter-ExtraLight.ttf in Resources */,
+				B177FF15B80B499CB631413F /* Inter-Light.ttf in Resources */,
+				9D17641D969548DA81C22876 /* Inter-Medium.ttf in Resources */,
+				03DC9E01837F42188158CB5F /* Inter-Regular.ttf in Resources */,
+				8A833C3222334832B0E644C1 /* Inter-SemiBold.ttf in Resources */,
+				23E7BA53108C4F16A7D02450 /* Inter-Thin.ttf in Resources */,
+				9001E99CE7C64FFA94A85FFF /* Karla-Bold.ttf in Resources */,
+				4CDDA44A67984878A619DA92 /* Karla-BoldItalic.ttf in Resources */,
+				CEB876A909854195BEDD2BF2 /* Karla-ExtraBold.ttf in Resources */,
+				99DA5ED00DB14199BA7C4AF5 /* Karla-ExtraBoldItalic.ttf in Resources */,
+				40FB04CF0B7B4A0E8FD2F4BA /* Karla-ExtraLight.ttf in Resources */,
+				284EB85D3910413D823DCCE0 /* Karla-ExtraLightItalic.ttf in Resources */,
+				ADB69D18A4514CBA85CBA25C /* Karla-Italic.ttf in Resources */,
+				2C8FC834A0954714B863E4CC /* Karla-Light.ttf in Resources */,
+				C2098B1D6F22479DBF2ED8A6 /* Karla-LightItalic.ttf in Resources */,
+				A1DB5E2FE1844167B0020137 /* Karla-Medium.ttf in Resources */,
+				84346A381D044C3D93C95449 /* Karla-MediumItalic.ttf in Resources */,
+				8B8E45E08E934D91A1CC450C /* Karla-Regular.ttf in Resources */,
+				BC5F8286A26140499628242D /* Karla-SemiBold.ttf in Resources */,
+				2644A38DB9224DA194A66EDD /* Karla-SemiBoldItalic.ttf in Resources */,
+				934D540955AA48369EF8C675 /* Montserrat-Black.ttf in Resources */,
+				A2C654A6E0CF4BF98C37E748 /* Montserrat-BlackItalic.ttf in Resources */,
+				1893525A311B47E5857677CC /* Montserrat-Bold.ttf in Resources */,
+				E7B1E562383F430F8084C49D /* Montserrat-BoldItalic.ttf in Resources */,
+				C3FDCB312295457794296606 /* Montserrat-ExtraBold.ttf in Resources */,
+				6005880433BC4EB9AF09F372 /* Montserrat-ExtraBoldItalic.ttf in Resources */,
+				A142EC979487459DA251D28F /* Montserrat-ExtraLight.ttf in Resources */,
+				9BBD92E3CC324AF0AC416A4E /* Montserrat-ExtraLightItalic.ttf in Resources */,
+				B2EF481EB2454E4C82ABCEE6 /* Montserrat-Italic.ttf in Resources */,
+				3600DF317C974926AF45D24E /* Montserrat-Light.ttf in Resources */,
+				C35B84722FCA41E68219C7E3 /* Montserrat-LightItalic.ttf in Resources */,
+				0A74C9582ABF40D2A2F2F0CC /* Montserrat-Medium.ttf in Resources */,
+				EF253C0C44C641F3BBB32B7F /* Montserrat-MediumItalic.ttf in Resources */,
+				4E6B79B228D4C65500307327 /* GoogleService-Info.plist in Resources */,
+				B331F03F6E934B96A8A8D964 /* Montserrat-Regular.ttf in Resources */,
+				C0E8D8266A0D49BBA82CA563 /* Montserrat-SemiBold.ttf in Resources */,
+				A353D00940C3415DB7DCF2BC /* Montserrat-SemiBoldItalic.ttf in Resources */,
+				C4B0A0A6318E489AA7911EBE /* Montserrat-Thin.ttf in Resources */,
+				EFFA17B6536240C18D594CA3 /* Montserrat-ThinItalic.ttf in Resources */,
+				035D6CEF45C541FEA7480A11 /* OpenSans-Bold.ttf in Resources */,
+				6CCC2F01AEB2406AB7AD4539 /* OpenSans-BoldItalic.ttf in Resources */,
+				37BC569A188F4296B40B6D11 /* OpenSans-ExtraBold.ttf in Resources */,
+				7B20B8069FD74602A458678B /* OpenSans-ExtraBoldItalic.ttf in Resources */,
+				4E2AFA30E30F41949CFD25B3 /* OpenSans-Italic.ttf in Resources */,
+				FCBC224B7EA64034A72BC2AA /* OpenSans-Light.ttf in Resources */,
+				56970D098BA14DB0AD35FFDB /* OpenSans-LightItalic.ttf in Resources */,
+				77E0CD48ED974F069F8A5044 /* OpenSans-Medium.ttf in Resources */,
+				85A9CE44ECFF4286ADC80347 /* OpenSans-MediumItalic.ttf in Resources */,
+				40BD4E1DBE5C4CE3AD395B10 /* OpenSans-Regular.ttf in Resources */,
+				1F1D05D00CE047748DDAE6E9 /* OpenSans-SemiBold.ttf in Resources */,
+				BB003F21F58947418752B8BD /* OpenSans-SemiBoldItalic.ttf in Resources */,
+				76BC064515594D8D9FC3F59D /* Poppins-Black.ttf in Resources */,
+				5C44DA3A01EE4051863C9468 /* Poppins-BlackItalic.ttf in Resources */,
+				3E7FFD3F613E47A7AA9A9516 /* Poppins-Bold.ttf in Resources */,
+				20DFA9A04BBD478D9BB1A34A /* Poppins-BoldItalic.ttf in Resources */,
+				2CE707868CDC4C948E368CAC /* Poppins-ExtraBold.ttf in Resources */,
+				C6C4D9D10858457BBF196A48 /* Poppins-ExtraBoldItalic.ttf in Resources */,
+				5F06F41047FA41C98774CD99 /* Poppins-ExtraLight.ttf in Resources */,
+				12BE7A7C6D0F4FEE9D3BBC27 /* Poppins-ExtraLightItalic.ttf in Resources */,
+				B897A293C03344AAB6112AE5 /* Poppins-Italic.ttf in Resources */,
+				A500013CC283418C8F7DC677 /* Poppins-Light.ttf in Resources */,
+				AAC0C150D65C4270AC1418CA /* Poppins-LightItalic.ttf in Resources */,
+				D5F68F36BF2B443F8529587F /* Poppins-Medium.ttf in Resources */,
+				D3196CE51CD245E788BFBEE1 /* Poppins-MediumItalic.ttf in Resources */,
+				C891D58F7B1B48D6A21C7CF4 /* Poppins-Regular.ttf in Resources */,
+				06603445D65B44FA8AE23DC7 /* Poppins-SemiBold.ttf in Resources */,
+				F8691BDB54E34B5F9B522DF5 /* Poppins-SemiBoldItalic.ttf in Resources */,
+				E6746269E4E14003983DE523 /* Poppins-Thin.ttf in Resources */,
+				E674F11164A94969BE25A761 /* Poppins-ThinItalic.ttf in Resources */,
+				5344E0CE59C5566461720FA3 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 12;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		379B764E86ADAC22596BD2DD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		39DF976AC93F664216B7F28C /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReferralApp-ReferralAppTests/Pods-ReferralApp-ReferralAppTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		46D5FCB32B8491BC955A12E7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ReferralApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		855D0E9AB7B56099997D2AC4 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A0A1FC3010985819B0E82BD2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ReferralApp-ReferralAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A3F89A01A8CAF776767A45A8 /* [CP-User] [RNFB] Core Configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "[CP-User] [RNFB] Core Configuration";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/usr/bin/env bash\n#\n# Copyright (c) 2016-present Invertase Limited & Contributors\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this library except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#   http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n#\n\n##########################################################################\n##########################################################################\n#\n#  NOTE THAT IF YOU CHANGE THIS FILE YOU MUST RUN pod install AFTERWARDS\n#\n#  This file is installed as an Xcode build script in the project file\n#  by cocoapods, and you will not see your changes until you pod install\n#\n##########################################################################\n##########################################################################\n\nset -e\n\n_MAX_LOOKUPS=2;\n_SEARCH_RESULT=''\n_RN_ROOT_EXISTS=''\n_CURRENT_LOOKUPS=1\n_JSON_ROOT=\"'react-native'\"\n_JSON_FILE_NAME='firebase.json'\n_JSON_OUTPUT_BASE64='e30=' # { }\n_CURRENT_SEARCH_DIR=${PROJECT_DIR}\n_PLIST_BUDDY=/usr/libexec/PlistBuddy\n_TARGET_PLIST=\"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}\"\n_DSYM_PLIST=\"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist\"\n\n# plist arrays\n_PLIST_ENTRY_KEYS=()\n_PLIST_ENTRY_TYPES=()\n_PLIST_ENTRY_VALUES=()\n\nfunction setPlistValue {\n  echo \"info:      setting plist entry '$1' of type '$2' in file '$4'\"\n  ${_PLIST_BUDDY} -c \"Add :$1 $2 '$3'\" $4 || echo \"info:      '$1' already exists\"\n}\n\nfunction getFirebaseJsonKeyValue () {\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$1'); puts output[$_JSON_ROOT]['$2']\"\n  else\n    echo \"\"\n  fi;\n}\n\nfunction jsonBoolToYesNo () {\n  if [[ $1 == \"false\" ]]; then\n    echo \"NO\"\n  elif [[ $1 == \"true\" ]]; then\n    echo \"YES\"\n  else echo \"NO\"\n  fi\n}\n\necho \"info: -> RNFB build script started\"\necho \"info: 1) Locating ${_JSON_FILE_NAME} file:\"\n\nif [[ -z ${_CURRENT_SEARCH_DIR} ]]; then\n  _CURRENT_SEARCH_DIR=$(pwd)\nfi;\n\nwhile true; do\n  _CURRENT_SEARCH_DIR=$(dirname \"$_CURRENT_SEARCH_DIR\")\n  if [[ \"$_CURRENT_SEARCH_DIR\" == \"/\" ]] || [[ ${_CURRENT_LOOKUPS} -gt ${_MAX_LOOKUPS} ]]; then break; fi;\n  echo \"info:      ($_CURRENT_LOOKUPS of $_MAX_LOOKUPS) Searching in '$_CURRENT_SEARCH_DIR' for a ${_JSON_FILE_NAME} file.\"\n  _SEARCH_RESULT=$(find \"$_CURRENT_SEARCH_DIR\" -maxdepth 2 -name ${_JSON_FILE_NAME} -print | /usr/bin/head -n 1)\n  if [[ ${_SEARCH_RESULT} ]]; then\n    echo \"info:      ${_JSON_FILE_NAME} found at $_SEARCH_RESULT\"\n    break;\n  fi;\n  _CURRENT_LOOKUPS=$((_CURRENT_LOOKUPS+1))\ndone\n\nif [[ ${_SEARCH_RESULT} ]]; then\n  _JSON_OUTPUT_RAW=$(cat \"${_SEARCH_RESULT}\")\n  _RN_ROOT_EXISTS=$(ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$_JSON_OUTPUT_RAW'); puts output[$_JSON_ROOT]\" || echo '')\n\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    if ! python3 --version >/dev/null 2>&1; then echo \"python3 not found, firebase.json file processing error.\" && exit 1; fi\n    _JSON_OUTPUT_BASE64=$(python3 -c 'import json,sys,base64;print(base64.b64encode(bytes(json.dumps(json.loads(open('\"'${_SEARCH_RESULT}'\"', '\"'rb'\"').read())['${_JSON_ROOT}']), '\"'utf-8'\"')).decode())' || echo \"e30=\")\n  fi\n\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n\n  # config.app_data_collection_default_enabled\n  _APP_DATA_COLLECTION_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_data_collection_default_enabled\")\n  if [[ $_APP_DATA_COLLECTION_ENABLED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseDataCollectionDefaultEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_DATA_COLLECTION_ENABLED\")\")\n  fi\n\n  # config.analytics_auto_collection_enabled\n  _ANALYTICS_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_auto_collection_enabled\")\n  if [[ $_ANALYTICS_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_COLLECTION\")\")\n  fi\n\n  # config.analytics_collection_deactivated\n  _ANALYTICS_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_collection_deactivated\")\n  if [[ $_ANALYTICS_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_DEACTIVATED\")\")\n  fi\n\n  # config.analytics_idfv_collection_enabled\n  _ANALYTICS_IDFV_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_idfv_collection_enabled\")\n  if [[ $_ANALYTICS_IDFV_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_IDFV_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_IDFV_COLLECTION\")\")\n  fi\n\n  # config.analytics_default_allow_analytics_storage\n  _ANALYTICS_STORAGE=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_analytics_storage\")\n  if [[ $_ANALYTICS_STORAGE ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_ANALYTICS_STORAGE\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_STORAGE\")\")\n  fi\n\n  # config.analytics_default_allow_ad_storage\n  _ANALYTICS_AD_STORAGE=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_storage\")\n  if [[ $_ANALYTICS_AD_STORAGE ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_STORAGE\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AD_STORAGE\")\")\n  fi\n\n  # config.analytics_default_allow_ad_user_data\n  _ANALYTICS_AD_USER_DATA=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_user_data\")\n  if [[ $_ANALYTICS_AD_USER_DATA ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_USER_DATA\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AD_USER_DATA\")\")\n  fi\n\n  # config.analytics_default_allow_ad_personalization_signals\n  _ANALYTICS_PERSONALIZATION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_personalization_signals\")\n  if [[ $_ANALYTICS_PERSONALIZATION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_PERSONALIZATION\")\")\n  fi\n\n  # config.analytics_registration_with_ad_network_enabled\n  _ANALYTICS_REGISTRATION_WITH_AD_NETWORK=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_registration_with_ad_network_enabled\")\n  if [[ $_ANALYTICS_REGISTRATION_WITH_AD_NETWORK ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_REGISTRATION_WITH_AD_NETWORK_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_REGISTRATION_WITH_AD_NETWORK\")\")\n  fi\n\n  # config.google_analytics_automatic_screen_reporting_enabled\n  _ANALYTICS_AUTO_SCREEN_REPORTING=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_automatic_screen_reporting_enabled\")\n  if [[ $_ANALYTICS_AUTO_SCREEN_REPORTING ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAutomaticScreenReportingEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_SCREEN_REPORTING\")\")\n  fi\n\n  # config.perf_auto_collection_enabled\n  _PERF_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_auto_collection_enabled\")\n  if [[ $_PERF_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_enabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_AUTO_COLLECTION\")\")\n  fi\n\n  # config.perf_collection_deactivated\n  _PERF_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_collection_deactivated\")\n  if [[ $_PERF_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_deactivated\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_DEACTIVATED\")\")\n  fi\n\n  # config.messaging_auto_init_enabled\n  _MESSAGING_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"messaging_auto_init_enabled\")\n  if [[ $_MESSAGING_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseMessagingAutoInitEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_MESSAGING_AUTO_INIT\")\")\n  fi\n\n  # config.in_app_messaging_auto_colllection_enabled\n  _FIAM_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"in_app_messaging_auto_collection_enabled\")\n  if [[ $_FIAM_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseInAppMessagingAutomaticDataCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_FIAM_AUTO_INIT\")\")\n  fi\n\n  # config.app_check_token_auto_refresh\n  _APP_CHECK_TOKEN_AUTO_REFRESH=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_check_token_auto_refresh\")\n  if [[ $_APP_CHECK_TOKEN_AUTO_REFRESH ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAppCheckTokenAutoRefreshEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_CHECK_TOKEN_AUTO_REFRESH\")\")\n  fi\n\n  # config.crashlytics_disable_auto_disabler - undocumented for now - mainly for debugging, document if becomes useful\n  _CRASHLYTICS_AUTO_DISABLE_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"crashlytics_disable_auto_disabler\")\n  if [[ $_CRASHLYTICS_AUTO_DISABLE_ENABLED == \"true\" ]]; then\n    echo \"Disabled Crashlytics auto disabler.\" # do nothing\n  else\n    _PLIST_ENTRY_KEYS+=(\"FirebaseCrashlyticsCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"NO\")\n  fi\nelse\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n  echo \"warning:   A firebase.json file was not found, whilst this file is optional it is recommended to include it to configure firebase services in React Native Firebase.\"\nfi;\n\necho \"info: 2) Injecting Info.plist entries: \"\n\n# Log out the keys we're adding\nfor i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n  echo \"    ->  $i) ${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\"\ndone\n\nfor plist in \"${_TARGET_PLIST}\" \"${_DSYM_PLIST}\" ; do\n  if [[ -f \"${plist}\" ]]; then\n\n    # paths with spaces break the call to setPlistValue. temporarily modify\n    # the shell internal field separator variable (IFS), which normally\n    # includes spaces, to consist only of line breaks\n    oldifs=$IFS\n    IFS=\"\n\"\n\n    for i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n      setPlistValue \"${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\" \"${plist}\"\n    done\n\n    # restore the original internal field separator value\n    IFS=$oldifs\n  else\n    echo \"warning:   A Info.plist build output file was not found (${plist})\"\n  fi\ndone\n\necho \"info: <- RNFB build script finished\"\n";
+		};
+		AE48B1DAF40C1870AFC45125 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReferralApp/Pods-ReferralApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FD10A7F022414F080027D42C /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* ReferralAppTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				4EB75DC42876E4DD006F5E44 /* File.swift in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* ReferralApp */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A8CAF7F726BBB72C52CEA71C /* Pods-ReferralApp-ReferralAppTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ReferralAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReferralApp.app/ReferralApp";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 12B08E6EE2BA37909B2DF5BD /* Pods-ReferralApp-ReferralAppTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = ReferralAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReferralApp.app/ReferralApp";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AB9A8C1625EB74451C69FC5B /* Pods-ReferralApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = ReferralApp/ReferralApp.entitlements;
+				CURRENT_PROJECT_VERSION = 18;
+				DEVELOPMENT_TEAM = ZR8Q9SMAF9;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ReferralApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.refferalpro.refferalpro;
+				PRODUCT_NAME = ReferralApp;
+				SWIFT_OBJC_BRIDGING_HEADER = "ReferralApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C04810E2578499BFDFED50CD /* Pods-ReferralApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = ReferralApp/ReferralApp.entitlements;
+				CURRENT_PROJECT_VERSION = 18;
+				DEVELOPMENT_TEAM = ZR8Q9SMAF9;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ReferralApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.refferalpro.refferalpro;
+				PRODUCT_NAME = ReferralApp;
+				SWIFT_OBJC_BRIDGING_HEADER = "ReferralApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CC = "";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CXX = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD = "";
+				LDPLUSPLUS = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CC = "";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				CXX = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD = "";
+				LDPLUSPLUS = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "ReferralAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ReferralApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ReferralApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

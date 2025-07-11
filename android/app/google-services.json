@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "556152839270",
+    "project_id": "referral-pro-e7b0f",
+    "storage_bucket": "referral-pro-e7b0f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556152839270:android:ac8e8af8cc187c34f721a7",
+        "android_client_info": {
+          "package_name": "com.referralpro.referralpro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556152839270-hf0o8nncru11e0sku4srhomdh6rc05fr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.referralpro.referralpro",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "556152839270-mhvfrgfkobff6ti0irkaro4pquneqtbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI5s6euq_NLCLVHDMHbldx_4_Gvi4xgL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556152839270-mhvfrgfkobff6ti0irkaro4pquneqtbi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "556152839270-67hpjqs094337l6pajot41epgbvctk62.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appguys.refferalpro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
